@@ -1,0 +1,17 @@
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\bin\Debug\net8.0-windows\AlieksieievaDiploma.exe
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\bin\Debug\net8.0-windows\AlieksieievaDiploma.deps.json
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\bin\Debug\net8.0-windows\AlieksieievaDiploma.runtimeconfig.json
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\bin\Debug\net8.0-windows\AlieksieievaDiploma.dll
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\bin\Debug\net8.0-windows\AlieksieievaDiploma.pdb
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.Form1.resources
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.csproj.GenerateResource.cache
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.GeneratedMSBuildEditorConfig.editorconfig
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.AssemblyInfoInputs.cache
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.AssemblyInfo.cs
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.csproj.CoreCompileInputs.cache
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.dll
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\refint\AlieksieievaDiploma.dll
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.pdb
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.genruntimeconfig.cache
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\ref\AlieksieievaDiploma.dll
+D:\Рабочий стол\прошлый рабочий стол\Мага 2\AlieksieievaDiploma\AlieksieievaDiploma\obj\Debug\net8.0-windows\AlieksieievaDiploma.CanvasSizeForm.resources
